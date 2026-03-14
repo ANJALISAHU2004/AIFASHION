@@ -179,11 +179,6 @@ Aura
 
 ## 1. Clone the Repository
 
-```
-git clone https://github.com/yourusername/aura.git
-cd aura
-```
-
 ## 2. Install Frontend Dependencies
 
 ```
